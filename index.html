@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>경북대학교 도서관 | 주요 업무 안내 포털</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- 상단 유틸리티 바 -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <span>국민과 함께하는 열린 학술정보 허브 · 경북대학교 도서관</span>
+      <div class="top-links">
+        <a href="#branches">분관 및 운영시간</a>
+        <a href="#citizen-guide">지역주민 이용안내</a>
+        <a href="#faq">자주 묻는 질문</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 메인 헤더 -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="logo" aria-label="경북대학교 도서관 홈">
+        <span class="logo-mark">KNU</span>
+        <span class="logo-text">
+          <strong>경북대학교 도서관</strong>
+          <small>주요 업무 안내 포털</small>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="주요 메뉴">
+        <a href="#overview">도서관 소개</a>
+        <a href="#core-duties">주요 업무</a>
+        <a href="#branches">시설·분관</a>
+        <a href="#citizen-guide">국민 이용안내</a>
+        <a href="#news">소식·FAQ</a>
+      </nav>
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="메뉴 열기" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-nav" id="mobileNav">
+      <a href="#overview">도서관 소개</a>
+      <a href="#core-duties">주요 업무</a>
+      <a href="#branches">시설·분관</a>
+      <a href="#citizen-guide">국민 이용안내</a>
+      <a href="#news">소식·FAQ</a>
+    </div>
+  </header>
+
+  <!-- 히어로 섹션 -->
+  <section class="hero" id="overview">
+    <div class="container hero-inner">
+      <div class="hero-content">
+        <span class="badge">KYUNGPOOK NATIONAL UNIVERSITY LIBRARY</span>
+        <h1>지식과 미래를 잇는<br />열린 학술 공간</h1>
+        <p>
+          경북대학교 도서관은 대학 구성원의 교육·연구를 지원할 뿐만 아니라,
+          대구·경북 지역사회와 국민에게 지식 자원을 개방하는 거점 국립대학 도서관입니다.
+        </p>
+        <div class="hero-actions">
+          <a href="#core-duties" class="btn btn-primary">주요 업무 살펴보기</a>
+          <a href="#citizen-guide" class="btn btn-outline">지역주민 이용안내</a>
+        </div>
+      </div>
+      <div class="hero-stats" aria-label="도서관 주요 현황">
+        <div class="stat-card">
+          <span class="stat-num">340만+</span>
+          <span class="stat-label">소장 장서 (책)</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">8만+</span>
+          <span class="stat-label">전자저널·학술DB</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">4개</span>
+          <span class="stat-label">캠퍼스·주제분관</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">365일</span>
+          <span class="stat-label">온라인 학술정보 개방</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 주요 업무 섹션 -->
+  <section class="section" id="core-duties">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">CORE SERVICES</span>
+        <h2>경북대학교 도서관 주요 업무</h2>
+        <p>자료의 수집부터 연구 지원, 지역사회 개방까지 도서관이 수행하는 핵심 역할을 소개합니다.</p>
+      </div>
+
+      <!-- 업무 탭 버튼 -->
+      <div class="duty-tabs" role="tablist" aria-label="주요 업무 분류">
+        <button class="tab-btn active" role="tab" aria-selected="true" data-tab="collection">1. 자료 수집·정리</button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-tab="circulation">2. 열람·대출 서비스</button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-tab="research">3. 학술연구·교육 지원</button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-tab="community">4. 지역사회 개방·문화</button>
+      </div>
+
+      <!-- 탭 패널 -->
+      <div class="duty-panels">
+        <!-- 1. 자료 수집·정리 -->
+        <div class="duty-panel active" id="panel-collection" role="tabpanel">
+          <div class="panel-grid">
+            <div class="panel-summary">
+              <h3>학술정보 확충 및 디지털 아카이브 구축</h3>
+              <p>
+                국내외 최신 학술 단행본, 학술지, 전자저널, 웹DB를 체계적으로 수집하고
+                국제 표준 목록·분류 체계를 적용해 누구나 쉽게 검색·이용할 수 있도록 정리합니다.
+              </p>
+              <ul class="check-list">
+                <li>전공·교양 및 연구용 국내외 도서 상시 구입</li>
+                <li>전자책(e-Book), 전자저널, 학술 데이터베이스 구독</li>
+                <li>경북대학교 학위논문 및 연구성과 리포지터리(dCollection) 구축</li>
+                <li>고문헌·귀중본 보존 및 디지털화 아카이빙</li>
+              </ul>
+            </div>
+            <div class="panel-cards">
+              <div class="mini-card">
+                <h4>희망도서 신청</h4>
+                <p>이용자가 필요로 하는 자료를 신청받아 신속히 검토·구입하여 비치합니다.</p>
+              </div>
+              <div class="mini-card">
+                <h4>자료 기증·납본</h4>
+                <p>교내외 기관 및 개인의 학술자료 기증을 접수하고 영구 보존합니다.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. 열람·대출 서비스 -->
+        <div class="duty-panel" id="panel-circulation" role="tabpanel">
+          <div class="panel-grid">
+            <div class="panel-summary">
+              <h3>온·오프라인 자료 열람 및 대출·상호대차</h3>
+              <p>
+                중앙도서관과 각 주제분관의 방대한 장서를 쾌적한 환경에서 열람하고 대출할 수 있으며,
+                교내에 없는 자료는 타 대학 및 국가기관과 연계해 제공합니다.
+              </p>
+              <ul class="check-list">
+                <li>무인 자가대출·반납기 및 24시간 도서 반납함 운영</li>
+                <li>대출 예약 및 분관 간 자료 상호대차(캠퍼스 내 배송)</li>
+                <li>타 대학 도서관 자료 상호대차(KERIS RISS 연계)</li>
+                <li>모바일 앱 기반 열람실 좌석 배정 및 스터디룸 예약</li>
+              </ul>
+            </div>
+            <div class="panel-cards">
+              <div class="mini-card">
+                <h4>스마트 열람 환경</h4>
+                <p>노트북 열람석, 그룹 스터디룸, 멀티미디어실 등 목적별 학습 공간을 제공합니다.</p>
+              </div>
+              <div class="mini-card">
+                <h4>자료 보존 및 서고 관리</h4>
+                <p>훼손 도서 수선, 장서 점검, 보존서고 운영으로 자료의 수명을 연장합니다.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. 학술연구·교육 지원 -->
+        <div class="duty-panel" id="panel-research" role="tabpanel">
+          <div class="panel-grid">
+            <div class="panel-summary">
+              <h3>연구 경쟁력 강화를 위한 맞춤형 정보 지원</h3>
+              <p>
+                학부생의 리포트 작성부터 대학원생·교수의 심화 연구까지,
+                학술정보 활용 교육과 연구성과 분석 서비스를 제공합니다.
+              </p>
+              <ul class="check-list">
+                <li>학술DB·참고문헌 관리도구(EndNote 등) 활용 정기 교육</li>
+                <li>연구논문 출판 지원 및 연구영향력(SCI, Scopus 등) 분석</li>
+                <li>원문복사 서비스(DDS)를 통한 국내외 미소장 논문 제공</li>
+                <li>표절 예방 프로그램 및 연구윤리 관련 정보 안내</li>
+              </ul>
+            </div>
+            <div class="panel-cards">
+              <div class="mini-card">
+                <h4>전담 사서 상담</h4>
+                <p>주제별 전담 사서가 문헌 검색 전략과 학술DB 활용법을 1:1로 안내합니다.</p>
+              </div>
+              <div class="mini-card">
+                <h4>신입생·이용자 교육</h4>
+                <p>도서관 이용법, 자료 검색 실습 등 맞춤형 정보활용교육을 운영합니다.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. 지역사회 개방·문화 -->
+        <div class="duty-panel" id="panel-community" role="tabpanel">
+          <div class="panel-grid">
+            <div class="panel-summary">
+              <h3>국민에게 열린 지식문화 플랫폼</h3>
+              <p>
+                거점 국립대학 도서관으로서 지역주민에게 자료 열람과 대출 기회를 제공하고,
+                다양한 독서·문화 프로그램을 통해 지역사회와 소통합니다.
+              </p>
+              <ul class="check-list">
+                <li>지역주민(만 18세 이상 대구·경북 거주자 등) 특별열람증 발급</li>
+                <li>인문학 특강, 저자와의 만남, 북토크 등 문화 행사 개최</li>
+                <li>주제별 북큐레이션 및 고문헌·기획 전시 운영</li>
+                <li>장애인 및 정보취약계층을 위한 도서관 접근성 지원</li>
+              </ul>
+            </div>
+            <div class="panel-cards">
+              <div class="mini-card">
+                <h4>열린 문화공간</h4>
+                <p>전시실, 라운지, 복합문화공간을 통해 학술과 예술이 만나는 경험을 제공합니다.</p>
+              </div>
+              <div class="mini-card">
+                <h4>지역 도서관 협력</h4>
+                <p>대구·경북 공공도서관 및 유관기관과 자료·프로그램을 교류합니다.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 시설 및 분관 안내 -->
+  <section class="section section-alt" id="branches">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">FACILITIES &amp; BRANCHES</span>
+        <h2>도서관 시설 및 분관 안내</h2>
+        <p>캠퍼스별 특화된 자료실과 열람 공간을 운영하고 있습니다.</p>
+      </div>
+      <div class="branch-grid">
+        <article class="branch-card">
+          <div class="branch-badge">본관</div>
+          <h3>중앙도서관 (구관·신관)</h3>
+          <p>인문·사회·자연·공학 전 분야 장서 소장, 일반열람실, 멀티미디어실, 그룹스터디룸 운영</p>
+          <ul>
+            <li><strong>위치:</strong> 대구캠퍼스 중앙</li>
+            <li><strong>자료실:</strong> 평일 09:00 ~ 21:00 (방학 중 단축)</li>
+          </ul>
+        </article>
+        <article class="branch-card">
+          <div class="branch-badge">의학</div>
+          <h3>의학·치의학 분관</h3>
+          <p>의학, 치의학, 간호학 등 보건의료 분야 전문 학술지 및 임상 데이터베이스 제공</p>
+          <ul>
+            <li><strong>위치:</strong> 동인동 의과대학 캠퍼스</li>
+            <li><strong>자료실:</strong> 평일 09:00 ~ 18:00</li>
+          </ul>
+        </article>
+        <article class="branch-card">
+          <div class="branch-badge">법학</div>
+          <h3>법학전문도서관</h3>
+          <p>국내외 법령집, 판례집, 법률 학술지 및 법학전문대학원 연구 지원 자료 소장</p>
+          <ul>
+            <li><strong>위치:</strong> 법학전문대학원 내</li>
+            <li><strong>자료실:</strong> 평일 09:00 ~ 21:00</li>
+          </ul>
+        </article>
+        <article class="branch-card">
+          <div class="branch-badge">상주</div>
+          <h3>상주캠퍼스 분관</h3>
+          <p>생태환경·축산·과학기술 분야 특성화 장서 및 지역주민 개방 열람실 운영</p>
+          <ul>
+            <li><strong>위치:</strong> 경북 상주시 상주캠퍼스</li>
+            <li><strong>자료실:</strong> 평일 09:00 ~ 18:00</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 국민(지역주민) 이용안내 -->
+  <section class="section" id="citizen-guide">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">PUBLIC ACCESS</span>
+        <h2>국민(지역주민) 도서관 이용안내</h2>
+        <p>경북대학교 구성원이 아니어도 아래 절차를 통해 도서관 자료를 이용하실 수 있습니다.</p>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card">
+          <span class="step-num">01</span>
+          <h3>이용 신청</h3>
+          <p>도서관 홈페이지 또는 방문을 통해 지역주민 특별열람증 발급을 신청합니다. (신분증 지참)</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num">02</span>
+          <h3>출입증 발급</h3>
+          <p>중앙도서관 이용자서비스센터에서 본인 확인 후 출입증(모바일 또는 카드)을 발급받습니다.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num">03</span>
+          <h3>자료 열람·대출</h3>
+          <p>자료실 내 도서를 자유롭게 열람하고, 대출 권한 부여 시 지정 권수만큼 대출할 수 있습니다.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num">04</span>
+          <h3>반납 및 재이용</h3>
+          <p>대출 기간 내 무인 반납기 또는 데스크에 반납하며, 연체 없이 지속적으로 이용 가능합니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 소식 및 FAQ -->
+  <section class="section section-alt" id="news">
+    <div class="container two-col">
+      <!-- 공지사항 -->
+      <div>
+        <div class="sub-header">
+          <h3>도서관 주요 소식</h3>
+          <span class="muted">최근 안내사항</span>
+        </div>
+        <ul class="news-list">
+          <li>
+            <span class="news-tag">공지</span>
+            <a href="#citizen-guide">지역주민 특별열람증 신규 발급 및 이용 수칙 안내</a>
+            <time>2026.12.01</time>
+          </li>
+          <li>
+            <span class="news-tag">교육</span>
+            <a href="#core-duties">학술정보 활용 및 참고문헌 관리(EndNote) 온라인 워크숍</a>
+            <time>2026.11.25</time>
+          </li>
+          <li>
+            <span class="news-tag">전시</span>
+            <a href="#core-duties">경북대학교 도서관 소장 고문헌·기록물 특별전 개최</a>
+            <time>2026.11.18</time>
+          </li>
+          <li>
+            <span class="news-tag">안내</span>
+            <a href="#branches">동계 방학 기간 중앙도서관 및 분관 운영시간 조정 안내</a>
+            <time>2026.11.10</time>
+          </li>
+        </ul>
+      </div>
+
+      <!-- FAQ -->
+      <div id="faq">
+        <div class="sub-header">
+          <h3>자주 묻는 질문 (FAQ)</h3>
+          <span class="muted">클릭하여 답변 확인</span>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">
+              <span>일반 시민도 도서관 자료를 열람할 수 있나요?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a">
+              <p>네, 가능합니다. 만 18세 이상 대구·경북 지역주민 등 일반 국민도 신분증을 지참하여 특별열람증을 발급받으시면 중앙도서관 자료실 출입 및 도서 열람이 가능합니다.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">
+              <span>도서관에 없는 책이나 논문은 어떻게 이용하나요?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a">
+              <p>교내 미소장 자료는 희망도서 신청을 통해 구입을 요청하거나, KERIS(RISS) 상호대차 및 원문복사 서비스를 통해 타 대학·기관의 자료를 받아보실 수 있습니다.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">
+              <span>도서 기증은 어떻게 신청하나요?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a">
+              <p>학술적 가치가 있는 도서나 개인 소장 자료의 기증을 원하실 경우, 도서관 수서·정리 담당 부서로 문의하시면 기증 가능 여부를 검토한 후 접수해 드립니다.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 푸터 -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>경북대학교 도서관</strong>
+        <p>(41566) 대구광역시 북구 대학로 80 경북대학교 중앙도서관</p>
+        <p>대표전화: 053-950-4650 · 이메일: library@knu.ac.kr</p>
+      </div>
+      <div class="footer-copy">
+        <p>본 페이지는 경북대학교 도서관의 주요 업무를 국민에게 소개하기 위한 정보전달 포털입니다.</p>
+        <p>© 2026 Kyungpook National University Library. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
